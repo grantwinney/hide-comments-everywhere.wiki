@@ -6,6 +6,7 @@
 ║ T: Tag (i.e. div)
 ║ I: Id (i.e. div_id)
 ║ C: Class (i.e. div_class)
+║ D: Selector used for comment systems that delay loading
 ╚══════════════════════════════
 
 
@@ -18,6 +19,7 @@ FACEBOOK:
 DISQUS:
 
 - [I] disqus_thread
+- [D] #disqus_thread > iframe
 
 
 AUTOMATTIC:
