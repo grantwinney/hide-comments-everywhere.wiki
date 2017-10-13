@@ -23,7 +23,7 @@ LIVEFYRE:
 - .commentlist
 
 
-MEDIUM: _(and blogs running on their platform)_
+MEDIUM: (and blogs running on their platform)
 
 - .responsesStreamWrapper
 
