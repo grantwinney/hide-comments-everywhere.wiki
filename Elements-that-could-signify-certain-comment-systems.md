@@ -1,41 +1,35 @@
 ```
-║ KEY:
-║ 
-║ <div id="div_id" class="div_class">text</div>
-║
-║ T: Tag (i.e. div)
-║ I: Id (i.e. div_id)
-║ C: Class (i.e. div_class)
-║ D: Selector used for comment systems that delay loading
-╚══════════════════════════════
-
-
 FACEBOOK:
 
-- [T] fb:comments-count
-- [C] fb-comments
+- fb:comments-count
+- fb-comments
 
 
 DISQUS:
 
-- [I] disqus_thread
-- [D] #disqus_thread > iframe
+- #disqus_thread
+- #disqus_thread > iframe
 
 
 AUTOMATTIC:
 
-- [C] o2-display-comments-toggle
-- [C] o2-post-comments
-- [C] o2-post-comment-controls
+- .o2-display-comments-toggle
+- .o2-post-comments
+- .o2-post-comment-controls
 
 
 LIVEFYRE:
 
-- [C] commentlist
+- .commentlist
+
+
+MEDIUM: _(and blogs running on their platform)_
+
+- .responsesStreamWrapper
 
 
 WORDPRESS / OTHERS:
 
-- [I] comments
-- [I] respond
+- #comments, #respond
+- .comments, .respond
 ```
