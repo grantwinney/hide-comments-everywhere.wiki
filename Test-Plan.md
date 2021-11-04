@@ -1,4 +1,4 @@
-Some things to test after an update:
+Some things to test after changing code:
 
 * Select option: _"Press the icon in the toolbar to toggle comment visibility..."_
   * Go to a [site that's in downloaded list](https://meta.stackexchange.com/questions/336526/stack-overflow-is-doing-me-ongoing-harm-its-time-to-fix-it)
@@ -10,4 +10,9 @@ Some things to test after an update:
   * Clear the user whitelist and blacklist, and go to a [site that's blocked by default selector](https://grantwinney.com/about/)
   * Add `^https://grantwinney\.com/` to personal whitelist and refresh _(should override default selector)_
   * Add `^https://grantwinney\.com/; #comments, #hyvor-talk-view` to personal blacklist _(should override personal whitelist)_
-  * 
+
+* Deselect the same option, and try all the above again
+
+* Add a site to the whitelist via the popup
+* Submit a site to be blocked via the popup
+* Submit the blacklist from the Options page
