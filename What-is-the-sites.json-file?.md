@@ -5,37 +5,39 @@ The sites.json file holds all the [CSS selectors](https://developer.mozilla.org/
 * The "excluded_selectors" key defines a few selectors that _shouldn't_ be hidden, mostly for sites that show programming language code blocks that include comments in the code samples.
 * The "excluded_sites" defines a few sites for which blocking comments pretty much breaks the site.
 
-# Catchall Block
+# Which commenting systems are blocked?
 
 Many sites use one of the widespread commenting systems, like Disqus. There's no point in defining the same elements for sites over and over again, so the "catchall_selectors" block handles the most common use-cases. If a site _needs_ to be handled individually, it gets added to the "sites" block.
 
 Which commenting systems to some of the catchall selectors represent?
 
-**Automattic**
+## Automattic
 
 - .o2-display-comments-toggle
 - .o2-post-comments
 - .o2-post-comment-controls
 
-**Disqus**
+## Disqus
 
 - #disqus_thread
 - #disqus_thread > iframe
 
-**Facebook**
+## Facebook
 
 - fb:comments-count
 - fb-comments
 
-**Livefyre**
+## Livefyre
 
 - .commentlist
 
-**Medium** _(and blogs running on their platform)_
+## Medium
+
+_(and blogs running on their platform)_
 
 - .responsesStreamWrapper
 
-**WordPress / Misc**
+## WordPress / Misc
 
 - #comments, #respond
 - .comments, .respond
