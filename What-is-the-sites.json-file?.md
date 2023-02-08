@@ -9,13 +9,17 @@ The sites.json file holds all the [CSS selectors](https://developer.mozilla.org/
 
 Many sites use one of the widespread commenting systems, like Disqus. There's no point in defining the same elements for sites over and over again, so the "catchall_selectors" block handles the most common use-cases. If a site _needs_ to be handled individually, it gets added to the "sites" block.
 
-Which commenting systems to some of the catchall selectors represent?
+Which commenting systems do some of the catchall selectors represent?
 
 ## Automattic
 
 - .o2-display-comments-toggle
 - .o2-post-comments
 - .o2-post-comment-controls
+
+## Discourse
+
+- #discourse-comments
 
 ## Disqus
 
@@ -24,8 +28,11 @@ Which commenting systems to some of the catchall selectors represent?
 
 ## Facebook
 
-- fb:comments-count
-- fb-comments
+- .fb-comments
+
+## Hyvor Talk
+
+- #hyvor-talk-view
 
 ## Livefyre
 
@@ -36,6 +43,16 @@ Which commenting systems to some of the catchall selectors represent?
 _(and blogs running on their platform)_
 
 - .responsesStreamWrapper
+
+## Spot.IM (OpenWeb)
+
+- #spotim-specific
+- #spotIm-conversations-module-wrapper
+- .spot-im-comments
+
+## Vuukle
+
+- #vuukle-comments
 
 ## WordPress / Misc
 
