@@ -7,4 +7,4 @@ Welcome to the "Hide Comments Everywhere" wiki.
 
 ## How do I...
 
-* --
+* [... get the latest site definitions?](How-do-I-get-the-latest-site-definitions%3F)
