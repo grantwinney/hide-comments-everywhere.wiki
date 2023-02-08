@@ -11,21 +11,21 @@ Many sites use one of the widespread commenting systems, like Disqus. There's no
 
 Which commenting systems to some of the catchall selectors represent?
 
-**Facebook**
+**Automattic**
 
-- fb:comments-count
-- fb-comments
+- .o2-display-comments-toggle
+- .o2-post-comments
+- .o2-post-comment-controls
 
 **Disqus**
 
 - #disqus_thread
 - #disqus_thread > iframe
 
-**Automattic**
+**Facebook**
 
-- .o2-display-comments-toggle
-- .o2-post-comments
-- .o2-post-comment-controls
+- fb:comments-count
+- fb-comments
 
 **Livefyre**
 
