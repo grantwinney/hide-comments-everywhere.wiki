@@ -8,3 +8,7 @@ Welcome to the "Hide Comments Everywhere" wiki.
 ## How do I...
 
 * [... get the latest site definitions?](How-do-I-get-the-latest-site-definitions%3F)
+
+## Why don't you block...
+
+* [...Facebook?](Why-isn't-Facebook-blocked%3F)
