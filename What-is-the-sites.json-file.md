@@ -36,7 +36,7 @@ Many sites use one of the widespread commenting systems, like Disqus. There's no
 ## Giscus
 
 ```
-.gsc-comments
+.gsc-comments, .giscus-frame
 ```
 
 ## Hyvor Talk
