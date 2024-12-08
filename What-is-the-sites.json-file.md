@@ -33,6 +33,12 @@ Many sites use one of the widespread commenting systems, like Disqus. There's no
 .fb-comments
 ```
 
+## Giscus
+
+```
+.gsc-comments
+```
+
 ## Hyvor Talk
 
 ```
