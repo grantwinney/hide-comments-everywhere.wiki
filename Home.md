@@ -11,4 +11,4 @@ Welcome to the "Hide Comments Everywhere" wiki.
 
 ## Why don't you block...
 
-* [...Facebook?](Why-isn't-Facebook-blocked)
+* [...Facebook?](Why-isn't-Facebook-&-Instagram-blocked)
