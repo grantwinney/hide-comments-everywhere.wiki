@@ -1,6 +1,9 @@
 The sites.json file holds all the [CSS selectors](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_Selectors) that should be applied to sites.
 
 * The "sites" key defines selectors for individual sites.
+  * For a given domain, subdomains should be listed first (i.e. blog.example.com)
+  * The domain by itself should come after any subdomains (i.e. example.com), since it'll be treated as a catch-all for any URL not matching one of the subdomains
+  * If all subdomains use the same selectors for their comments (such as stackoverflow), then listing just the domain is enough
 * The "catchall_selectors" key defines selectors that apply to any site that isn't in the "sites" block. _(more on that below)_
 * The "excluded_selectors" key defines a few selectors that _shouldn't_ be hidden, mostly for sites that show programming language code blocks that include comments in the code samples.
 * The "excluded_sites" defines a few sites for which blocking comments pretty much breaks the site.
